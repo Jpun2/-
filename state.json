@@ -57,7 +57,7 @@
     "alerted": false
   },
   "amd_touch_200sma": {
-    "alerted": true
+    "alerted": false
   },
   "amd_rsi_oversold": {
     "alerted": false
