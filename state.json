@@ -9,7 +9,7 @@
     "alerted": true
   },
   "spy_macd_bull_cross": {
-    "alerted": true
+    "alerted": false
   },
   "be_macd_bull_cross": {
     "alerted": true
@@ -24,7 +24,7 @@
     "alerted": true
   },
   "amd_macd_bull_cross": {
-    "alerted": true
+    "alerted": false
   },
   "goog_touch_200sma": {
     "alerted": false
@@ -54,7 +54,7 @@
     "alerted": false
   },
   "nvda_rsi_oversold": {
-    "alerted": false
+    "alerted": true
   },
   "amd_touch_200sma": {
     "alerted": false
