@@ -15,7 +15,7 @@
     "alerted": false
   },
   "qqq_macd_bull_cross": {
-    "alerted": true
+    "alerted": false
   },
   "nvda_macd_bull_cross": {
     "alerted": false
@@ -63,7 +63,7 @@
     "alerted": false
   },
   "spy_rsi_oversold": {
-    "alerted": false
+    "alerted": true
   },
   "be_rsi_oversold": {
     "alerted": false
