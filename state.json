@@ -36,7 +36,7 @@
     "alerted": false
   },
   "goog_rsi_oversold": {
-    "alerted": true
+    "alerted": false
   },
   "soxx_touch_200sma": {
     "alerted": false
@@ -63,7 +63,7 @@
     "alerted": false
   },
   "spy_rsi_oversold": {
-    "alerted": true
+    "alerted": false
   },
   "be_rsi_oversold": {
     "alerted": false
